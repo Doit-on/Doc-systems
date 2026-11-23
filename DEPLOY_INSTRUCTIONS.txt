@@ -1,0 +1,16 @@
+# Document Systems (DS) v2.9.10 - GitHub Pages Deployment Files
+================================================================
+
+ไฟล์ทั้งหมดในโฟลเดอร์นี้คือไฟล์สำหรับขึ้นระบบ (Deploy) เข้า GitHub Pages:
+- index.html   : ไฟล์ระบบแอปพลิเคชันตัวจริงเวอร์ชัน v2.9.10 (Single-file Standalone Bundle)
+- 404.html     : ไฟล์สำหรับ GitHub Pages Single Page Application routing
+- .nojekyll    : ป้องกันไม่ให้ GitHub ทำการประมวลผล Jekyll
+- _redirects   : การตั้งค่า routing
+- logo.png     : โลโก้ บจก. ล๊อกแมท อินทิเกรชั่น (LMI)
+- logo_nnap.png: โลโก้ บจก. เหนือน้ำแอร์ ปทุมธานี (NNAP)
+
+การอัปเกรดในเวอร์ชัน v2.9.10:
+1. Background Real-time Auto-Sync: ซิงค์ข้อมูลอัตโนมัติทุก 35 วินาที และซิงค์ทันทีเมื่อสลับแท็บกลับมาหน้าจอ
+2. ลำดับเอกสารล่าสุดอยู่บนสุดเสมอ: จัดเรียงตาม docDate (YYYY-MM-DD) ล่าสุด และ createdAt เวลาบันทึกจริง ไม่หล่นลงล่างแม้เป็นหมวดบัญชี (ACC / ADM)
+3. ระบบป้องกันการกดเบิ้ลเอกสาร (Double-submission Lock & 5-minute guard) ป้องกันปัญหาเอกสารซ้ำซ้อน
+4. ระบบ Admin ลบเอกสารถาวรและกระจายสัญญาณ Tombstone ไปยังทุกเครื่องที่เชื่อมต่อ ลบทั้งในเครื่องและ Google Sheets ไม่เด้งกลับมาอีก
