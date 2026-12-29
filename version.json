@@ -1,5 +1,5 @@
 {
-  "appVersion": "2.10.0",
+  "appVersion": "2.11.0",
   "releaseDate": "2026-12-29",
-  "notes": "Master Standard v2.2.8 Upgrade: Corporate Slate UI + Dark Mode, 3-Step Cyber Security Shield (Server Auth/HMAC Token/RBAC/Lockdown), PDPA Notice, Sync Reminder Guard, Version Auto-Refresh, Dual Thai User Manual, Real pingHealth, 3-2-1 Auto-Backup & Lazy Signature Load"
+  "notes": "Bento Grid UI Redesign (bento-grid-ui): High-Contrast Flat Widgets, Floating Dark Bento Sidebar, Pill Top Bar, Split Bento Login Gate, 4-Column Overview Bento with Pure SVG Approval Ring & Bento Analytics — Zero DB/Backend/A4 Print Impact"
 }
